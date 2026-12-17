@@ -9,8 +9,9 @@
 	"compatibility_date": "2026-06-08",
 	"observability": {
 		"enabled": true
-  "workers_dev": false,
-  "routes": [
+	},
+    "workers_dev": false,
+    "routes": [
     { "pattern": "mta-sts.cookie.us.ci", "custom_domain": true },
     { "pattern": "mta-sts.pixel.kz.ci", "custom_domain": true },
     { "pattern": "mta-sts.pixels.de5.net", "custom_domain": true },
