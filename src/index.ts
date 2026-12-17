@@ -1,6 +1,16 @@
-export default {
+// src/index.ts
+var index_default = {
   async fetch(request) {
     const url = new URL(request.url);
+    if (/(?:^|\/)\.env(?:$|\.)/i.test(url.pathname)) {
+      return new Response("Not found", { status: 404 });
+    }
+    if (url.pathname === "/debug/default/view" || url.pathname.endsWith("/debug/default/view")) {
+      return new Response("Not found", { status: 404 });
+    }
+    if (/(?:^|\/)\.git\/config$/i.test(url.pathname)) {
+      return new Response("Not found", { status: 404 });
+    }
     if (url.pathname !== "/.well-known/mta-sts.txt") {
       return new Response("Not found", { status: 404 });
     }
@@ -9,9 +19,14 @@ export default {
       {
         headers: {
           "content-type": "text/plain; charset=utf-8",
-          "cache-control": "public, max-age=300",
-        },
-      },
+          "cache-control": "public, max-age=300"
+        }
+      }
     );
-  },
+  }
 };
+export {
+  index_default as default
+};
+//# sourceMappingURL=index.js.map
+
