@@ -3,15 +3,16 @@
  * https://developers.cloudflare.com/workers/wrangler/configuration/
  */
 {
-	"$schema": "node_modules/wrangler/config-schema.json",
-	"name": "mta-sts-proxy",
-	"main": "src/index.ts",
-	"compatibility_date": "2026-06-08",
-	"observability": {
-		"enabled": true
-	},
-    "workers_dev": false,
-    "routes": [
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "mta-sts-proxy",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-06-08",
+  "observability": {
+    "enabled": true
+  },
+  "workers_dev": false,
+  "routes": [
+    // Domains that are zones on this account: Custom Domains (hostname only, no path)
     { "pattern": "mta-sts.cookie.us.ci", "custom_domain": true },
     { "pattern": "mta-sts.pixel.kz.ci", "custom_domain": true },
     { "pattern": "mta-sts.pixels.de5.net", "custom_domain": true },
@@ -29,9 +30,11 @@
     { "pattern": "mta-sts.rear.sryze.cc", "custom_domain": true },
     { "pattern": "mta-sts.greys.pp.ua", "custom_domain": true },
     { "pattern": "mta-sts.shawn.pp.ua", "custom_domain": true },
+
+    // Custom hostnames routed through the reaver.de5.net zone
     { "pattern": "mta-sts.ge.kk5.uk/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.ipv64.net/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.kk5.uk", "zone_name": "reaver.de5.net" },
+    { "pattern": "mta-sts.grey.kk5.uk/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.pine.nx.kg/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.pixelx.isroot.in/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.zone.cf/*", "zone_name": "reaver.de5.net" },
@@ -39,7 +42,7 @@
     { "pattern": "mta-sts.shawn.int.yt/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.zxn.qd.je/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.qr.new.tg/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.co.ink", "zone_name": "reaver.de5.net" },
+    { "pattern": "mta-sts.grey.co.ink/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.zh.kg/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.wwxx.uk/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.abrdns.com/*", "zone_name": "reaver.de5.net" },
