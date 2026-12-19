@@ -6,7 +6,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mta-sts-proxy",
   "main": "src/index.ts",
-  "compatibility_date": "2026-06-08",
+  "compatibility_date": "2026-12-15",
   "observability": {
     "enabled": true
   },
@@ -46,6 +46,7 @@
     { "pattern": "mta-sts.grey.zh.kg/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.wwxx.uk/*", "zone_name": "reaver.de5.net" },
     { "pattern": "mta-sts.grey.abrdns.com/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.cookie.l.cd/*", "zone_name": "reaver.de5.net" }
+    { "pattern": "mta-sts.cookie.l.cd/*", "zone_name": "reaver.de5.net" },
+    { "pattern": "mta-sts.grey.localhost.cc/*", "zone_name": "reaver.de5.net" }
   ]
 }
