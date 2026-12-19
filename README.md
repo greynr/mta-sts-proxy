@@ -1,21 +1,30 @@
-# MTA-STS proxy
+# MTA-STS policy worker
 
-A Cloudflare Worker that proxies the Cloudflare Email Service [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461) policy file so it can be served from your own domain under the well-known URI:
+A Cloudflare Worker that serves an [MTA-STS](https://datatracker.ietf.org/doc/html/rfc8461) policy at the well-known URI for every `mta-sts.<domain>` host routed to it:
 
 ```
 https://mta-sts.<your-domain>/.well-known/mta-sts.txt
 ```
 
-The Worker fetches `https://mta-sts.mx.cloudflare.net/.well-known/mta-sts.txt` and returns it unchanged.
+The policy is defined statically in `src/index.ts` (currently the Lark mail servers `mx1`–`mx3.larksuite.com`, `mode: enforce`, `max_age: 2419200`). Any other path returns 404; only `GET` and `HEAD` are allowed.
 
 ## Usage
 
-1. Deploy the Worker (use the **Deploy to Cloudflare** button in the docs, or run `npm run deploy`).
-2. Add a custom domain of `mta-sts.<your-domain>` under **Settings** > **Domains & Routes**.
-3. Confirm the policy is served:
+1. Edit `MX_HOSTS`, `MODE` and `MAX_AGE` in `src/index.ts`. Use `testing` mode while validating, then switch to `enforce`.
+2. Add the hostnames to `routes` in `wrangler.jsonc`.
+3. `npm install`, then `npm run deploy`.
+4. Verify:
 
    ```sh
    curl https://mta-sts.<your-domain>/.well-known/mta-sts.txt
    ```
 
-For the full setup — including the `_mta-sts` DNS record and testing before enforcing — refer to [Configure MTA-STS](https://developers.cloudflare.com/email-service/configuration/mta-sts/).
+5. Publish the `_mta-sts.<your-domain>` TXT record (`v=STSv1; id=<new id>`), and change the `id` whenever the policy changes.
+
+## Development
+
+```sh
+npm test            # vitest (Workers runtime)
+npm run typecheck   # tsc
+npm run cf-typegen  # regenerate worker-configuration.d.ts after changing wrangler.jsonc
+```
