@@ -30,6 +30,7 @@
     { "pattern": "mta-sts.rear.sryze.cc", "custom_domain": true },
     { "pattern": "mta-sts.greys.pp.ua", "custom_domain": true },
     { "pattern": "mta-sts.shawn.pp.ua", "custom_domain": true },
+    { "pattern": "mta-sts.grey.fj.kg", "custom_domain": true },
 
     // Custom hostnames routed through the reaver.de5.net zone
     { "pattern": "mta-sts.ge.kk5.uk/*", "zone_name": "reaver.de5.net" },
