@@ -7,6 +7,7 @@
     "dev": "wrangler dev",
     "start": "wrangler dev",
     "test": "vitest run",
+    "check-hosts": "node scripts/check-hosts.mjs",
     "typecheck": "tsc --noEmit",
     "cf-typegen": "wrangler types"
   },

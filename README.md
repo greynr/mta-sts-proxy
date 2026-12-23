@@ -19,6 +19,8 @@ The policy is defined statically in `src/index.ts` (currently the Lark mail serv
    curl https://mta-sts.<your-domain>/.well-known/mta-sts.txt
    ```
 
+   Routes do not create DNS records. For a `zone_name` hostname, add a CNAME at that domain's DNS provider and add it under **SSL/TLS → Custom Hostnames** on the routing zone, otherwise it fails with `NXDOMAIN` or a certificate error. Run `npm run check-hosts` after deploying to find hostnames that are not working.
+
 5. Publish the `_mta-sts.<your-domain>` TXT record (`v=STSv1; id=<new id>`), and change the `id` whenever the policy changes.
 
 ## Development
