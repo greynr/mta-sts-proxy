@@ -17,7 +17,11 @@ describe("mta-sts-proxy", () => {
 		const lines = (await res.text()).split("\r\n");
 		expect(lines[0]).toBe("version: STSv1");
 		expect(lines).toContain("mode: enforce");
-		expect(lines.filter((l) => l.startsWith("mx: ")).length).toBeGreaterThan(0);
+		expect(lines.filter((l) => l.startsWith("mx: "))).toEqual([
+			"mx: mx1.larksuite.com",
+			"mx: mx2.larksuite.com",
+			"mx: mx3.larksuite.com",
+		]);
 		expect(lines).toContain("max_age: 2419200");
 		expect(lines.at(-1)).toBe(""); // trailing CRLF
 	});
