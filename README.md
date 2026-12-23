@@ -11,7 +11,7 @@ The policy is defined statically in `src/index.ts` (currently the Lark mail serv
 ## Usage
 
 1. Edit `MX_HOSTS`, `MODE` and `MAX_AGE` in `src/index.ts`. Use `testing` mode while validating, then switch to `enforce`.
-2. Add the hostnames to `routes` in `wrangler.jsonc`.
+2. Add the hostnames to `routes` in `wrangler.jsonc`, keeping each group in A–Z order. Use `custom_domain` for zones on this account, or a `/*` route with `zone_name` for custom hostnames routed through another zone.
 3. `npm install`, then `npm run deploy`.
 4. Verify:
 
