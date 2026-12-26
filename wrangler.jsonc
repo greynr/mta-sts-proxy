@@ -6,7 +6,7 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "mta-sts-proxy",
   "main": "src/index.ts",
-  "compatibility_date": "2026-12-15",
+  "compatibility_date": "2026-12-17",
   "observability": {
     "enabled": true
   },
@@ -33,23 +33,26 @@
     { "pattern": "mta-sts.shawnhillary.my", "custom_domain": true },
     { "pattern": "mta-sts.zxen.dpdns.org", "custom_domain": true },
 
-    // Custom hostnames routed through the reaver.de5.net zone
-    { "pattern": "mta-sts.cookie.l.cd/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.ge.kk5.uk/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.abrdns.com/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.co.ink/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.ee.cd/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.ipv64.net/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.kk5.uk/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.localhost.cc/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.wwxx.uk/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.zh.kg/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.grey.zone.cf/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.pine.nx.kg/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.pixelx.isroot.in/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.qr.new.tg/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.shawn.int.yt/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.xyz.kk0.uk/*", "zone_name": "reaver.de5.net" },
-    { "pattern": "mta-sts.zxn.qd.je/*", "zone_name": "reaver.de5.net" }
+    // Custom hostnames routed through the pixels.de5.net zone
+    { "pattern": "mta-sts.cookie.l.cd/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.elysian.us.mw/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.ge.kk5.uk/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.abrdns.com/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.co.ink/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.ee.cd/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.fs.kg/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.ipv64.net/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.kk5.uk/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.localhost.cc/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.rr.kg/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.wwxx.uk/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.zh.kg/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.grey.zone.cf/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.pine.nx.kg/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.pixelx.isroot.in/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.qr.new.tg/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.shawn.int.yt/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.xyz.kk0.uk/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.zxn.qd.je/*", "zone_name": "pixels.de5.net" }
   ]
 }
