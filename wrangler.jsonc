@@ -49,6 +49,7 @@
     { "pattern": "mta-sts.grey.wwxx.uk/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.grey.zh.kg/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.grey.zone.cf/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mta-sts.mail.behave.xo.je/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.mail.shawn.lamanrasmi.com/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.pine.nx.kg/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.pixelx.isroot.in/*", "zone_name": "pixels.de5.net" },
