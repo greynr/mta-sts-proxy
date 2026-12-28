@@ -34,6 +34,8 @@
     { "pattern": "mta-sts.zxen.dpdns.org", "custom_domain": true },
 
     // Custom hostnames routed through the pixels.de5.net zone
+    { "pattern": "cdn.grey.loc.cc/*", "zone_name": "pixels.de5.net" },
+    { "pattern": "mail.shawn.lamanrasmi.com/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.cookie.l.cd/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.elysian.us.mw/*", "zone_name": "pixels.de5.net" },
     { "pattern": "mta-sts.ge.kk5.uk/*", "zone_name": "pixels.de5.net" },
